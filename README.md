@@ -79,6 +79,7 @@
 | [Leonardo AI](https://leonardo.ai) | Freemium / $12/mo | Game assets, consistent characters | ✅ |
 | [Adobe Firefly](https://firefly.adobe.com) | Freemium | Commercial safe, Adobe integration | ✅ |
 | [Stable Diffusion](https://stability.ai) | 🆓 Open source | Run locally, massive community | ✅ |
+| [Seedream AI Studio](https://seedream4.video/) | 🆓 Free tier | ByteDance Seedream 5.0/4.5/4.0, #1 AI Image Arena, 10 ref images + Kling 2.1 video | ✅ |
 
 **Best for:** Art → Midjourney | Text on images → Flux | Logos → Ideogram | Local → Stable Diffusion
 
