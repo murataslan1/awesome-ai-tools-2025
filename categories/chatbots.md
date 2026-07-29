@@ -17,6 +17,7 @@ In 2025, chatbots have evolved into **Cognitive Operating Systems**. They don't 
 | **Gemini** | Free / $20/mo | 1M | Google integration | Less creative |
 | **Perplexity** | Free / $20/mo | - | Citations, accuracy | Dry personality |
 | **Grok** | $30/mo | - | Real-time X data | Tied to X platform |
+| **GPTGeminiGrok.AI** | Free tier | - | Unified GPT/Gemini/Grok/Claude workspace | Limited daily quota |
 
 ---
 
