@@ -79,6 +79,7 @@
 | [Leonardo AI](https://leonardo.ai) | Freemium / $12/mo | Game assets, consistent characters | ✅ |
 | [Adobe Firefly](https://firefly.adobe.com) | Freemium | Commercial safe, Adobe integration | ✅ |
 | [Stable Diffusion](https://stability.ai) | 🆓 Open source | Run locally, massive community | ✅ |
+| [Nor Canvas](https://norcanvas.com/) | Freemium | Hosted infinite-canvas workbench for images and short videos | — |
 
 **Best for:** Art → Midjourney | Text on images → Flux | Logos → Ideogram | Local → Stable Diffusion
 
