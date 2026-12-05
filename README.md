@@ -210,6 +210,7 @@
 | [Jan](https://jan.ai) | 🆓 Free | Clean UI, local-first | ✅ |
 | [Open WebUI](https://openwebui.com) | 🆓 Free | ChatGPT-like UI for local models | ✅ Web |
 | [LocalAI](https://localai.io) | 🆓 Free | OpenAI API drop-in replacement | API |
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Open-source code; external model APIs billed separately | Replay structured drawing instructions as whiteboard explanations and inspect model comparisons; new lessons require API keys. | Web playback / Python runner |
 
 **Best for:** Developers → Ollama | Beginners → LM Studio | Privacy → GPT4All
 
