@@ -210,6 +210,7 @@
 | [Jan](https://jan.ai) | 🆓 Free | Clean UI, local-first | ✅ |
 | [Open WebUI](https://openwebui.com) | 🆓 Free | ChatGPT-like UI for local models | ✅ Web |
 | [LocalAI](https://localai.io) | 🆓 Free | OpenAI API drop-in replacement | API |
+| [ViralForge](https://github.com/fendouai/ViralForge) | Open-source code; external model APIs billed separately | Analyze local video structure and export editable projects through CLI/MCP; generation adapters remain incomplete. | CLI / Web |
 
 **Best for:** Developers → Ollama | Beginners → LM Studio | Privacy → GPT4All
 
