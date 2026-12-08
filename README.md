@@ -95,6 +95,7 @@
 | [Pika Labs](https://pika.art) | Freemium | Easy to use, good for social content | ✅ |
 | [HeyGen](https://heygen.com) | From $29/mo | AI avatars, talking head videos | ✅ |
 | [Synthesia](https://synthesia.io) | From $22/mo | Enterprise avatars, training videos | ✅ |
+| [AlphaDrama](https://www.getalphadrama.com) | From $19/mo | AI studio that turns stories/scripts into vertical 9:16 short dramas with the same locked characters across episodes, 9 native languages, one-click Autopilot; Seedance 2.5 30s $2.50-$3.33 (checked Dec 2026) | — |
 
 **Best for:** Quality → Sora | Value → Kling | Control → Runway | Avatars → HeyGen
 
