@@ -95,6 +95,7 @@
 | [Pika Labs](https://pika.art) | Freemium | Easy to use, good for social content | ✅ |
 | [HeyGen](https://heygen.com) | From $29/mo | AI avatars, talking head videos | ✅ |
 | [Synthesia](https://synthesia.io) | From $22/mo | Enterprise avatars, training videos | ✅ |
+| [AlphaDrama](https://www.getalphadrama.com) | From $19/mo | Vertical short dramas with consistent characters | ✅ |
 
 **Best for:** Quality → Sora | Value → Kling | Control → Runway | Avatars → HeyGen
 
@@ -242,6 +243,6 @@ Found a tool that should be listed? PRs welcome!
 
 Made with ❤️ by [Murat Aslan](https://github.com/murataslan1)
 
-*Last updated: November 2025*
+*Last updated: December 2026*
 
 </div>
