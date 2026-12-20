@@ -196,6 +196,8 @@
 | [AgentGPT](https://agentgpt.reworkd.ai) | Freemium | Browser-based agents | Platform |
 | [MetaGPT](https://github.com/geekan/MetaGPT) | 🆓 Open source | Software company simulation | Framework |
 
+| [SealedIn MCP](https://sealedin.ai/agents) | Free MCP / prepaid inference | Privacy-focused AI router; no registration; uncensored models and abliterated routes; model and pricing discovery | MCP integration |
+
 **Best for:** Production → CrewAI | Experimentation → AutoGPT | Building apps → LangChain
 
 ---
