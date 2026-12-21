@@ -210,6 +210,7 @@
 | [Jan](https://jan.ai) | 🆓 Free | Clean UI, local-first | ✅ |
 | [Open WebUI](https://openwebui.com) | 🆓 Free | ChatGPT-like UI for local models | ✅ Web |
 | [LocalAI](https://localai.io) | 🆓 Free | OpenAI API drop-in replacement | API |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | MIT source; external model APIs billed separately | A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys. | Skill / Web app |
 
 **Best for:** Developers → Ollama | Beginners → LM Studio | Privacy → GPT4All
 
