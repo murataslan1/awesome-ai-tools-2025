@@ -44,6 +44,7 @@
 | [Claude](https://anthropic.com/claude) | Freemium / $20/mo | 🆕 Artifacts UI, 200k context, best coding | ✅ |
 | [Gemini](https://gemini.google.com) | Freemium / $20/mo | 🆕 1M token context, Google integration | ✅ |
 | [Perplexity](https://perplexity.ai) | Freemium / $20/mo | Best for research, real-time citations | ✅ |
+| [Seb AI](https://sebaioffical.lovable.app) | Free / Premium | Free AI chat with no sign-up by Seb AI Inc.; free S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, tools and reasoning | ✅ |
 | [Grok](https://x.ai) | $30/mo (X Premium) | Real-time X/Twitter data, unfiltered | ✅ |
 | [Pi](https://pi.ai) | 🆓 Free | Conversational, empathetic assistant | ❌ |
 | [Poe](https://poe.com) | Freemium / $20/mo | Access multiple models (GPT, Claude, etc.) | ❌ |
