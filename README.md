@@ -95,6 +95,7 @@
 | [Pika Labs](https://pika.art) | Freemium | Easy to use, good for social content | ✅ |
 | [HeyGen](https://heygen.com) | From $29/mo | AI avatars, talking head videos | ✅ |
 | [Synthesia](https://synthesia.io) | From $22/mo | Enterprise avatars, training videos | ✅ |
+| [LobbyClip](https://www.lobbyclip.com/) | Paid one-time, from $4.99 | Two-photo AI duo videos for friends, couples and pets; limited conditional trial | No |
 
 **Best for:** Quality → Sora | Value → Kling | Control → Runway | Avatars → HeyGen
 
