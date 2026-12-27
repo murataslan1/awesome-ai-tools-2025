@@ -121,6 +121,7 @@
 |------|---------|-------------|-----|
 | [Jasper](https://jasper.ai) | From $59/mo | 🆕 Marketing OS, brand voice, enterprise | ✅ |
 | [Copy.ai](https://copy.ai) | Freemium / $36/mo | 🆕 GTM workflows, sales automation | ✅ |
+| [Sofia](https://www.sofia-post.com/en) | Freemium / €9 per location per month (Lite) | Draft social captions from photos and schedule approved posts | MCP |
 | [Writesonic](https://writesonic.com) | From $12/mo | SEO optimization, real-time data | ✅ |
 | [Notion AI](https://notion.so) | $10/mo add-on | Integrated in Notion workspace | ❌ |
 | [Grammarly](https://grammarly.com) | Freemium / $12/mo | Grammar, tone, clarity | ❌ |
